@@ -43,9 +43,9 @@ describe('API store + integration', () => {
   });
 
   it('filters and sorts tasks together', () => {
-    addTask('Late pending', '2024-12-01');
-    addTask('Early pending', '2024-01-01');
-    const completed = addTask('Completed', '2024-06-01');
+    addTask('Late pending', '2024-12-20');
+    addTask('Early pending', '2024-01-05');
+    const completed = addTask('Completed', '2024-06-10');
     completeTask(completed.id);
 
     const all = getAllTasks();
